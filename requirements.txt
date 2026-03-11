@@ -1,0 +1,5 @@
+Flask==2.3.3
+Flask-CORS==4.0.0
+pandas==2.0.3
+scipy==1.11.3
+gunicorn==21.2.0
